@@ -1,0 +1,3 @@
+== Welcome to the wikiIntegration wiki!
+
+Wow - the wiki ha an AsciiDoc Edit Mode!!!
