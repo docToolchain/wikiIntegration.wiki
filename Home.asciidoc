@@ -1,3 +1,10 @@
+:toc: left
+
 == Welcome to the wikiIntegration wiki!
 
 Wow - the wiki ha an AsciiDoc Edit Mode!!!
+
+=== Include test
+
+include::test.adoc[]
+
